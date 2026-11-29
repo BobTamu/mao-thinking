@@ -1,5 +1,7 @@
 # mao-thinking
 
+> 版本 v1.2 ｜ 新增一行安装命令
+
 一套可执行的**矛盾分析法**，做成 Agent Skills 格式。用于拆解复杂局势、做战略取舍、写结构硬的分析文章。
 
 它把一套散落在文章里的推理程序，整理成九道可以逐条执行的工序，并且给每一道工序配上自检问句。**核心不是文风，是工序。**
@@ -73,6 +75,14 @@
 ---
 
 ## 安装
+
+### 一行安装（Claude Code / Codex / Cursor 等）
+
+```bash
+npx skills add BobTamu/mao-thinking
+```
+
+### WorkBuddy
 
 ```
 ~/.workbuddy/skills/mao-thinking/
